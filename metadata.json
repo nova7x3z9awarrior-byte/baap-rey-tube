@@ -1,0 +1,6 @@
+{
+  "name": "Suii Tube",
+  "description": "Suii Tube — modern Android video streaming, swipe-down mini-player, YouTube device-code account sign-in, and public MediaStore offline downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
