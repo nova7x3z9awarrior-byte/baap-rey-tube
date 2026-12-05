@@ -40,7 +40,6 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
-
     buildTypes {
         debug {
             signingConfig = signingConfigs.getByName("debug")
@@ -52,7 +51,8 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("debugConfig")
+            // Temporary installable CI build; replace with private production signing before publishing.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
